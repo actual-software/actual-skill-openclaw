@@ -1,53 +1,23 @@
-# actual CLI Skill (OpenClaw variant)
+# actual CLI Skill (OpenClaw variant) — superseded
 
-A feature-complete AI companion for the [actual CLI](https://cli.actual.ai),
-an ADR-powered CLAUDE.md/AGENTS.md generator.
+> [!IMPORTANT]
+> This repository is **superseded and no longer maintained**. The canonical `actual` skill lives at **[actual-software/actual-skill](https://github.com/actual-software/actual-skill)**.
 
-This is the **OpenClaw/ClawdHub variant** of the skill. It includes an
-ADR Pre-Check section that nudges agents to check for existing ADR context
-before creating new skills or components.
+## Where the content went
 
-For the standard variant (Claude Code marketplace, Codex, manual installs),
-see [actual-software/actual-skill](https://github.com/actual-software/actual-skill).
+Everything this variant offered now lives in the canonical repository. The ADR Pre-Check section, the one piece that was unique to the OpenClaw variant, has been folded into the canonical skill, along with this repo's namespaced OpenClaw frontmatter. Nothing is lost by switching. The canonical copy is also ahead of this one on error catalog coverage, platform identity, and non-interactive usage.
 
-## What it does
+## Installing
 
-- Runs and troubleshoots `actual adr-bot` with pre-flight → dry-run → execute → diagnose → retry
-- Covers all 5 runners (claude-cli, anthropic-api, openai-api, codex-cli, cursor-cli)
-- Covers all 3 output formats (claude-md, agents-md, cursor-rules)
-- Includes error catalog, config reference, runner guide, and diagnostic script
-- ADR Pre-Check: checks for ADR context before creating new work (OpenClaw-specific)
+Install from [actual-software/actual-skill](https://github.com/actual-software/actual-skill#install). That repository is the single source for every surface: the Claude Code marketplace, Codex, manual and symlink installs, and `clawhub install actual`.
 
-## Install
-
-### ClawdHub (recommended)
-
-```bash
-clawhub install actual
-```
-
-### Manual
-
-Clone and copy the SKILL.md + supporting files into your skills directory:
-
-```bash
-git clone https://github.com/actual-software/actual-skill-openclaw.git ~/.local/share/actual-skill-openclaw
-
-# Copy to your agent's skills directory
-cp -r ~/.local/share/actual-skill-openclaw ~/.claude/skills/actual
-```
+Existing clones of this repository keep working, and nothing here has been deleted. There is just no reason to start a new one.
 
 ## Documentation
 
 - [Getting Started & Full Command Reference](https://cli.actual.ai/docs) — human-readable docs
 - [docs.md](https://cli.actual.ai/docs.md) — full docs in Markdown (machine-readable)
 - [llms.txt](https://cli.actual.ai/llms.txt) — concise LLM-friendly summary
-
-## Requirements
-
-- The [actual CLI](https://cli.actual.ai) installed
-  (`npm install -g @actualai/actual` or `brew install actual-software/actual/actual`)
-- At least one runner configured (see `actual runners`)
 
 ## License
 
