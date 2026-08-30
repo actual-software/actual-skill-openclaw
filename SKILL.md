@@ -22,6 +22,9 @@ metadata:
     homepage: https://cli.actual.ai
 ---
 
+> [!IMPORTANT]
+> **Superseded.** This file is no longer maintained. The canonical `actual` skill lives at [actual-software/actual-skill](https://github.com/actual-software/actual-skill), which now carries the ADR Pre-Check section this variant was forked for.
+
 # actual CLI Companion
 
 Inline knowledge and operational workflows for the actual CLI. Read this file first; load reference files only when you need deeper detail for a specific topic.
