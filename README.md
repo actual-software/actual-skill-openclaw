@@ -8,7 +8,7 @@ ADR Pre-Check section that nudges agents to check for existing ADR context
 before creating new skills or components.
 
 For the standard variant (Claude Code marketplace, Codex, manual installs),
-see [actual-software/actual-skill](https://github.com/actual-software/actual-skill).
+see [actual-software/actual-plugin](https://github.com/actual-software/actual-plugin).
 
 ## What it does
 
